@@ -1,0 +1,12 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.alhilali.attendance",
+      "sha256_cert_fingerprints": [
+        "37:E5:39:3A:4F:E7:E5:E6:2E:30:10:10:84:E0:9B:33:CA:6D:36:A3:21:A5:AE:3E:11:7A:43:C6:72:AD:54:9D"
+      ]
+    }
+  }
+]
