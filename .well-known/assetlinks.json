@@ -18,5 +18,15 @@
         "CE:69:32:DE:11:41:C8:52:5B:6D:20:FC:B9:93:05:59:26:1B:8A:AB:4B:76:CD:61:05:44:DC:A6:D3:D5:BB:DD"
       ]
     }
+  },
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.alhilali.platform",
+      "sha256_cert_fingerprints": [
+        "E1:D6:FB:CA:74:90:BD:71:6C:1C:5A:3C:23:10:47:3E:C3:F5:83:29:9B:57:6C:7E:68:85:44:DB:DE:9F:AF:AF"
+      ]
+    }
   }
 ]
