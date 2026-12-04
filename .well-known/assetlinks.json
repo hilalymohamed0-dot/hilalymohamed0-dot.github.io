@@ -1,6 +1,8 @@
 [
   {
-    "relation": ["delegate_permission/common.handle_all_urls"],
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
     "target": {
       "namespace": "android_app",
       "package_name": "com.alhilali.attendance",
@@ -10,7 +12,9 @@
     }
   },
   {
-    "relation": ["delegate_permission/common.handle_all_urls"],
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
     "target": {
       "namespace": "android_app",
       "package_name": "com.alhilali.student",
@@ -20,12 +24,26 @@
     }
   },
   {
-    "relation": ["delegate_permission/common.handle_all_urls"],
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
     "target": {
       "namespace": "android_app",
       "package_name": "com.alhilali.platform",
       "sha256_cert_fingerprints": [
         "E1:D6:FB:CA:74:90:BD:71:6C:1C:5A:3C:23:10:47:3E:C3:F5:83:29:9B:57:6C:7E:68:85:44:DB:DE:9F:AF:AF"
+      ]
+    }
+  },
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.alhilali.courses",
+      "sha256_cert_fingerprints": [
+        "AE:E1:6C:EA:B9:18:B5:05:7A:E9:34:E1:45:85:FC:E5:BC:56:BC:5B:B3:39:50:2E:0D:49:70:4A:0D:97:86:AD"
       ]
     }
   }
